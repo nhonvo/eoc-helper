@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "ruleCount": 25,
+  "rulePrefix": "C",
+  "categoryRuleIndex": {
+    "vault_tree": ["C01", "C02", "C03", "C04", "C05"],
+    "naming_media": ["C06", "C07", "C08", "C09"],
+    "frontmatter": ["C10", "C11", "C12", "C13", "C14", "C15"],
+    "writing_style": ["C16", "C17", "C18", "C19", "C20", "C21"],
+    "portable_security": ["C22", "C23", "C24", "C25"]
+  },
+  "canonicalVaultTree": {
+    "maxFolderDepth": 3,
+    "hubFilename": "index.md",
+    "privatePrefix": "_",
+    "privateRoot": "00_meta",
+    "publishedTracks": [
+      {
+        "id": "dsa",
+        "folder": "01_dsa",
+        "subfolders": [
+          "01_core_patterns/01_basics_and_arrays",
+          "01_core_patterns/02_searching_and_sorting",
+          "01_core_patterns/03_linear_structures",
+          "01_core_patterns/04_trees_and_heaps",
+          "01_core_patterns/05_graphs",
+          "01_core_patterns/06_recursion_and_greedy",
+          "01_core_patterns/07_dynamic_programming",
+          "01_core_patterns/08_advanced_patterns",
+          "02_solutions/01_neetcode",
+          "02_solutions/02_leetcode",
+          "02_solutions/03_interview_cake"
+        ]
+      },
+      {
+        "id": "engineering",
+        "folder": "02_engineering",
+        "subfolders": [
+          "01_languages_and_oop",
+          "02_backend_and_apis",
+          "03_databases_and_storage",
+          "04_distributed_and_concurrency",
+          "05_devops_and_containers",
+          "06_observability_and_security",
+          "07_cloud_and_ai",
+          "08_system_design_cases",
+          "09_sql_practice/01_leetcode",
+          "09_sql_practice/02_hackerrank",
+          "10_career_and_interviews"
+        ]
+      },
+      {
+        "id": "languages",
+        "folder": "03_languages",
+        "subfolders": [
+          "01_english",
+          "02_espanol",
+          "03_japanese",
+          "04_mandarin"
+        ]
+      },
+      {
+        "id": "certs",
+        "folder": "04_certifications",
+        "subfolders": [
+          "01_anthropic",
+          "02_aws",
+          "03_azure"
+        ]
+      }
+    ]
+  },
+  "writingStyleConfig": {
+    "allowDecorativeEmojis": false,
+    "maxConsecutiveBlankLines": 1,
+    "allowSectionHrDividers": false,
+    "allowDuplicateBodyH1": false,
+    "preferredListStyle": "compact-single-line",
+    "maxParagraphLines": 4
+  },
+  "frontmatterSchema": {
+    "required": ["title", "description", "created", "updated", "track", "status", "tags", "draft", "publish"],
+    "optional": ["type", "series", "series_order", "difficulty", "level", "aliases"],
+    "statusEnum": ["seedling", "budding", "evergreen"],
+    "trackEnum": ["dsa", "engineering", "languages", "certs"],
+    "typeEnum": ["guide", "solution", "concept", "cheat-sheet", "flashcard", "index"],
+    "legacyDateKeysToMigrate": ["date", "created_at", "updated_at", "last_updated"]
+  },
+  "automatedChecks": {
+    "folderNameRegex": "^(?:\\d{2}_)?[a-z0-9]+(?:_[a-z0-9]+)*$",
+    "fileNameRegex": "^(?:index|(?:\\d{2}_)?[a-z0-9]+(?:-[a-z0-9]+)*)\\.md$",
+    "excludedPrefixRegex": "^_",
+    "maxImageKb": 300
+  }
+}

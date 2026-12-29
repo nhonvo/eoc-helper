@@ -1,0 +1,24 @@
+# Dependencies & build artifacts
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Rebuildable local SQLite FTS5 cache & runtime data
+.cache/
+*.db
+*.db-wal
+*.db-shm
+
+# Local environment & secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Verification captures & OS junk
+verification-captures/
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
